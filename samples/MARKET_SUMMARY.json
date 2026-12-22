@@ -1,0 +1,231 @@
+{
+  "generatedAt": "2026-12-22T09:04:38Z",
+  "mode": "browse",
+  "regions": [
+    "com"
+  ],
+  "totalRecords": 20,
+  "appsCount": 20,
+  "totalInstalls": 21358,
+  "avgInstalls": 1067.9,
+  "medianInstalls": 521.5,
+  "avgRating": 5.0,
+  "premiumAppsCount": 0,
+  "appsWithContactsCount": 11,
+  "pricingBreakdown": {
+    "free": 20
+  },
+  "solutionTypeBreakdown": {
+    "application": 17,
+    "bi_report": 3
+  },
+  "maintenanceBreakdown": {
+    "stale": 19,
+    "aging": 1
+  },
+  "accessRiskBreakdown": {
+    "high": 12,
+    "medium": 4,
+    "low": 4
+  },
+  "topCategories": [
+    {
+      "category": "crm",
+      "count": 20
+    },
+    {
+      "category": "Sales and CRM",
+      "count": 20
+    }
+  ],
+  "topApiScopes": [
+    {
+      "scope": "CRM",
+      "count": 15
+    },
+    {
+      "scope": "Users (minimum)",
+      "count": 10
+    },
+    {
+      "scope": "Chat and Notifications",
+      "count": 8
+    },
+    {
+      "scope": "Users (basic)",
+      "count": 6
+    },
+    {
+      "scope": "Lists",
+      "count": 5
+    },
+    {
+      "scope": "Business Processes",
+      "count": 5
+    },
+    {
+      "scope": "Tasks",
+      "count": 5
+    },
+    {
+      "scope": "Company structure",
+      "count": 5
+    },
+    {
+      "scope": "User custom fields",
+      "count": 5
+    },
+    {
+      "scope": "Data storage",
+      "count": 5
+    },
+    {
+      "scope": "Online Store",
+      "count": 5
+    },
+    {
+      "scope": "Payment systems",
+      "count": 5
+    }
+  ],
+  "topAppsByInstalls": [
+    {
+      "appCode": "atevicom.payment",
+      "title": "Payment Calendar",
+      "region": "com",
+      "installs": 5568,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "apikit.ikpi",
+      "title": "KPI – Company Efficiency",
+      "region": "com",
+      "installs": 2700,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "integrations24.stripeintegration",
+      "title": "Stripe Integration",
+      "region": "com",
+      "installs": 2281,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "bitrix.gds_leads_en",
+      "title": "Leads",
+      "region": "com",
+      "installs": 1707,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "bitrix.pbi_leads_en",
+      "title": "Basic report on leads",
+      "region": "com",
+      "installs": 1537,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "bitrix.pbi_deals_en",
+      "title": "Deals",
+      "region": "com",
+      "installs": 1488,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "dgtor.rest_activity",
+      "title": "REST Activity - Expands business process capabilities",
+      "region": "com",
+      "installs": 984,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "vebstudiya_redham.depfields_wom",
+      "title": "Dependent fields",
+      "region": "com",
+      "installs": 920,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "integrations24.skrill",
+      "title": "Skrill Integration",
+      "region": "com",
+      "installs": 892,
+      "rating": 5.0,
+      "pricingType": "free"
+    },
+    {
+      "appCode": "supportpl_sp_z_oo.invoicing",
+      "title": "Invoicing",
+      "region": "com",
+      "installs": 563,
+      "rating": 5.0,
+      "pricingType": "free"
+    }
+  ],
+  "topDevelopersByInstalls": [
+    {
+      "partnerId": "25807155",
+      "partnerName": "Atevi Systems LLC",
+      "totalInstalls": 5568
+    },
+    {
+      "partnerId": "23584931",
+      "partnerName": "Alaio, inc",
+      "totalInstalls": 4732
+    },
+    {
+      "partnerId": "5697281",
+      "partnerName": "Bitrix24 Integrations",
+      "totalInstalls": 4035
+    },
+    {
+      "partnerId": "8915719",
+      "partnerName": "APIK IT",
+      "totalInstalls": 2700
+    },
+    {
+      "partnerId": "6745209",
+      "partnerName": "DGTOR",
+      "totalInstalls": 984
+    },
+    {
+      "partnerId": "5411951",
+      "partnerName": "Redham Digital",
+      "totalInstalls": 920
+    },
+    {
+      "partnerId": "6716713",
+      "partnerName": "MEDIASOL Sp. z o.o.",
+      "totalInstalls": 760
+    },
+    {
+      "partnerId": "1283730",
+      "partnerName": "MAVI",
+      "totalInstalls": 444
+    },
+    {
+      "partnerId": "7027747",
+      "partnerName": "CRMThink",
+      "totalInstalls": 404
+    },
+    {
+      "partnerId": "16955423",
+      "partnerName": "Optim24",
+      "totalInstalls": 321
+    }
+  ],
+  "catalogStats": {
+    "com": {
+      "storefrontTotalApps": 910,
+      "categoryTotalApps": 409
+    }
+  }
+}

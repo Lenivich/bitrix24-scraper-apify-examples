@@ -1,0 +1,2462 @@
+[{
+  "recordType": "app",
+  "appId": "18744",
+  "appCode": "vebstudiya_redham.depfields_wom",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Dependent fields",
+  "url": "https://www.bitrix24.com/apps/app/vebstudiya_redham.depfields_wom/",
+  "partnerId": "5411951",
+  "partnerName": "Redham Digital",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/5411951/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Dependent fields"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 920,
+  "installTier": "500-999",
+  "rating": 5,
+  "reviewsCount": 2,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 100,
+  "latestReviewAt": "2025-05-08",
+  "version": "Version 3",
+  "publishedAt": "2022-11-16",
+  "updatedAt": "2025-03-15",
+  "releasesCount": 2,
+  "daysSinceUpdate": 647,
+  "maintenanceStatus": "stale",
+  "scopesCount": 5,
+  "fullAccessScopesCount": 4,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Lists",
+      "description": "full access: view, create, edit and delete lists, sections, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Open Channels",
+      "description": "full access: view, create, edit and delete connectors; view and edit Open Channel settings; manage Open Channel agents etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Application embedding",
+      "description": "full access: view, create, edit and delete widgets",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [
+    "toxa.43@gmail.com"
+  ],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://auth2.bitrix24.net/oauth/select/?preset=im&IM_DIALOG=networkLinesf40746cf4ebf76c06c497ca3c8401fe6"
+  ],
+  "supportText": null,
+  "shortDescription": "Dependent fields for a large number of fields. If your fields depend on each other, set up and enter only the required data.",
+  "description": "The application allows you to fill in cards with a large number of fields, if the need to enter one field depends on the other. You can specify, when choosing which of the values, which additional field should be requested from the manager. The number of fields is not limited, you need to sel ect only the first field, fr om which the filling begins. The filled data can be viewed both in the current field, and this data also fall into the fields of Bitrix24. That will allow you to use them in the future along with the rest for filtering, output to documents and other tasks. Attention: for the application to work correctly, the fields used in the application must be added to the card Using the \"Basic\" tariff is completely free for 7 days of trial period, it includes an unlimited number of nestings when setting up fields, an unlimited number of fields used. The number of fields in leads and deals can be used 1 each. More details about tariffs .",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/757/ozgv2qq0dhl4i56s0y12n4a03y981lhn/250_250_1/depicon (1).png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/chpq1xx11y01q0gifirwm92kp3qzuy4d/1440_640_1/vebstudiya_redham.depfields_wom_screenshot_1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/fxi1rr47dn2n0d3dtug0hds7kxewu34a/1440_640_1/vebstudiya_redham.depfields_wom_screenshot_2.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/qzfj2p4x4bllrdrn72cdrzpo0d7m3txb/1440_640_1/vebstudiya_redham.depfields_wom_screenshot_3.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/51krx7jbxbopa8f96153i6o7w0wgleuq/1440_640_1/vebstudiya_redham.depfields_wom_screenshot_4.png"
+  ],
+  "screenshotsCount": 4,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:58:56Z"
+},
+{
+  "recordType": "app",
+  "appId": "23445",
+  "appCode": "sbc_sp_z_oo.app4",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Smart Finance scripts",
+  "url": "https://www.bitrix24.com/apps/app/sbc_sp_z_oo.app4/",
+  "partnerId": "1283730",
+  "partnerName": "MAVI",
+  "partnerUrl": "https://www.bitrix24.pl/partners/?ID=1283730",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Smart Finance scripts"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 444,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 2,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-09-25",
+  "version": "1",
+  "publishedAt": "2023-08-24",
+  "updatedAt": "2023-08-24",
+  "releasesCount": 0,
+  "daysSinceUpdate": 1216,
+  "maintenanceStatus": "stale",
+  "scopesCount": 2,
+  "fullAccessScopesCount": 2,
+  "accessRiskLevel": "medium",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Business Processes",
+      "description": "full access: view, create, edit and delete workflow actions, automation rules and triggers; view task list; run workflows",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [
+    "hello@mavi.team"
+  ],
+  "supportPhones": [
+    "+48 22 307 95 94"
+  ],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://smartfinance.bitrix24.site"
+  ],
+  "supportText": null,
+  "shortDescription": "SMART FINANCE scripts allow recording and saving income and expenses in Bitrix24 deals . You can also calculate the balance and expenses spent on the deal. In addition, it shows the deal's MARGIN.",
+  "description": "SMART FINANCE scripts allow recording and saving income and expenses in Bitrix24 deals. You can also calculate the balance and expenses spent on the deal. In addition, it shows the deal's MARGIN. Here is the list of actions you can do: ✅ income [sf] - r ecording and saving INCOME in deals ✋ show all entries [sf] - calculation of the balance of the client's debt in deals, shows all transaction costs, calculates and shows the MARGIN in deals ☑️ expense [sf] - recording and saving EXPENSES in deals ⚡️ send notification [sf] - send a notification to a responsible person You can watch our video to learn more",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/e0a/fddt52qcigj3npjpff9pegmg3gti4zuc/250_250_1/photo_2023-08-10 09.28.21.jpeg",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/d75/5jdein1un6ehihjc4qwux8lbd3r9xdfo/1440_640_1/all entries.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/e57/cqugp2uvcryxsd61gqirv6120tw3d8e8/1440_640_1/expense.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/490/pxz1epxqy79li8ggckd3ekmdunmvvu2e/1440_640_1/income .png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/e86/18ngs6uk4rs712g87g46y1bkb50ppsdw/1440_640_1/send notification.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/05b/xkb6t079eniflt9d5x9e2hvilf5ocbn8/1440_640_1/smart scripts.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/cd5/zqiwcrwviubdrzdh09bfq6loknrr8r13/1440_640_1/smart scripts installed.png"
+  ],
+  "screenshotsCount": 6,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:58:56Z"
+},
+{
+  "recordType": "app",
+  "appId": "20269",
+  "appCode": "crmthink.extrator",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Extractor",
+  "url": "https://www.bitrix24.com/apps/app/crmthink.extrator/",
+  "partnerId": "7027747",
+  "partnerName": "CRMThink",
+  "partnerUrl": "https://www.bitrix24.com.br/partners/?ID=7027747",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Extractor"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 404,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 2,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 100,
+  "latestReviewAt": "2024-11-12",
+  "version": "Version 2",
+  "publishedAt": "2024-01-26",
+  "updatedAt": "2024-08-30",
+  "releasesCount": 1,
+  "daysSinceUpdate": 844,
+  "maintenanceStatus": "stale",
+  "scopesCount": 13,
+  "fullAccessScopesCount": 9,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Tasks",
+      "description": "full access: view, create, edit and delete tasks, check lists, comments, files, dependencies, costs; view, create, edit and delete stages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Lists",
+      "description": "full access: view, create, edit and delete lists, sections, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Telephony",
+      "description": "restricted access: view, create, edit and delete outgoing call lines; search CRM clients by phone number; view, create, edit and delete SIP lines; manage call info pane and view call statistics",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Users (basic)",
+      "description": "read user list and contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Company structure",
+      "description": "full access: view, create, edit and delete departments",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Business Processes",
+      "description": "full access: view, create, edit and delete workflow actions, automation rules and triggers; view task list; run workflows",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Commercial catalog",
+      "description": "full access: add, edit and delete commercial catalog, prices, products, estimates, warehouses etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Custom fields settings",
+      "description": "full access: view, create, edit and delete custom field settings for some of the modules",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Telephony (outbound calls)",
+      "description": "restricted access: make outgoing calls via built-in telephony",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Tasks (extended permissions)",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    },
+    {
+      "name": "Robotic Process Automation (RPA)",
+      "description": "full access: view, add, edit and delete workflows, stages and timeline items; run activities",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [
+    "suporte@crmthink.com.br"
+  ],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [],
+  "supportText": null,
+  "shortDescription": "Extractor",
+  "description": "The Data Extractor is an exclusive solution developed by CRMThink, which makes it possible to extract data in a structured way from Bitrix24 to external sources (database: MySQL, SQL Server and PostgreSQL). All this data can be analyzed through specific Business Intelligence (BI) solutions, such as Power BI, Tableau, Google Locker Studio, Qlikview, among others. Some benefits of Data Extractor: Data extraction scheduling Filter based extraction Data deletion control Recording in an external database Bitrix24 entities that can be extracted: Deal (including Deal Product) Lead Company Contact Product Telephony Task (including Task Comments, Task Elapsed) Lists Activities User (including Departments) Smart Process Automation (SPA) - Beta CRM Comments Stage History Price U$ 60,00",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/92b/ynufooqhhrlglk02iov74dcnr811itov/250_250_1/Logo-Extrator-noName-icon.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/022/wnax2aisrh88398uqbvt5nr66xh7u0fn/1440_640_1/Captura de tela 2024-01-20 190549.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/0fc/vbpxs1wgbk4f8aaukonzy5nxiz161uv4/1440_640_1/Captura de tela 2024-01-18 203756.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/4b0/5g6hj3dcroce329h2a0pbdw918rnpvkq/1440_640_1/Captura de tela 2024-01-18 204218.png"
+  ],
+  "screenshotsCount": 3,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:58:57Z"
+},
+{
+  "recordType": "app",
+  "appId": "33973",
+  "appCode": "infinitybht_llc.aio_custom_fields_manager",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "AIO Custom Fields Manager",
+  "url": "https://www.bitrix24.com/apps/app/infinitybht_llc.aio_custom_fields_manager/",
+  "partnerId": "10083463",
+  "partnerName": "InfinityBHT, LLC",
+  "partnerUrl": "https://www.bitrix24.com/partners/?ID=10083463",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "AIO Custom Fields Manager"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 131,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 2,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 100,
+  "latestReviewAt": "2025-10-03",
+  "version": "1",
+  "publishedAt": "2025-10-02",
+  "updatedAt": "2025-10-02",
+  "releasesCount": 0,
+  "daysSinceUpdate": 446,
+  "maintenanceStatus": "stale",
+  "scopesCount": 4,
+  "fullAccessScopesCount": 3,
+  "accessRiskLevel": "medium",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "User custom fields",
+      "description": "full access: read, add, edit and delete custom fields inside user profiles",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Custom fields settings",
+      "description": "full access: view, create, edit and delete custom field settings for some of the modules",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": "https://b24.infinitybht.com/",
+  "supportEmails": [
+    "developers@infintiybht.com"
+  ],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://b24.infinitybht.com/"
+  ],
+  "supportText": null,
+  "shortDescription": "Effortlessly manage your Bitrix24 CRM custom fields",
+  "description": "AIO CRM Fields Manager is a powerful Bitrix24 app designed to provide full control over CRM custom fields. With an intuitive table-based interface, it allows users to view, filter, create, edit, duplicate, and manage custom fields across multiple CRM entities (Leads, Deals, Contacts, etc.). This app eliminates the hassle of managing custom fields manually by offering advanced filtering, bulk actions, and quick edits , making field management seamless and efficient. Key Features: ✅ Comprehensive Field Management Displays all custom fields from multiple CRM entities in a powerful table view . Filters fields by CRM entity, field type, required status, multiple values , and more. ✅ Advanced Custom Field Editing Quick edit for key parameters like required status, XML ID, sorting, etc. Full editor for complete field customization, including details, settings, and language translations. ✅ Bulk Actions for Faster Management Bulk delete custom fields across different CRM entities. Bulk edit multiple fields at once—apply settings like \"required,\" \"sorting,\" or XML ID to all selected fields. ✅ Smart Field Duplication & Creation Create new custom fields for any CRM entity. Duplicate existing fields with or without modifications before applying changes.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/e9d/ss5d128hxtf6m5wo2yedjp43ww54vcps/250_250_1/ChatGPT Image Sep 11, 2025, 11_09_43 AM.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/629/luoigro1rn4jvs7rrtg0flzhaudnvmdb/1440_640_1/CRM-Custom-Fields-Manager-09-11-2025_11_07_AM.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/4cc/n84jchhlw21z2g321ml4kwdc36g7acg9/1440_640_1/CRM-Custom-Fields-Manager-09-11-2025_11_058_AM.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/d7f/i76e8f3utfhkhgaedyy7kyrp2r302enm/1440_640_1/CRM-Custom-Fields-Manager-09-11-2025_11_057_AM.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/e0a/mofj36313qdtu351avz2h0x1loyp9aa5/1440_640_1/CRM-Custom-Fields-Manager-09-11-2025_11_05_AM.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/e09/y9xozrk6ag5law7gcpbetldtxtkcjtca/1440_640_1/CRM-Custom-Fields-Manager-09-11-2025_11_04_AM.png"
+  ],
+  "screenshotsCount": 5,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:58:58Z"
+},
+{
+  "recordType": "app",
+  "appId": "22657",
+  "appCode": "first_mind_co_ltd.zalo_oa_messenger",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Zalo OA Integration with Bitrix",
+  "url": "https://www.bitrix24.com/apps/app/first_mind_co_ltd.zalo_oa_messenger/",
+  "partnerId": "15325311",
+  "partnerName": "FIRST MIND CO., LTD",
+  "partnerUrl": "https://www.bitrix24.vn/partners/?ID=15325311",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Zalo OA Integration with Bitrix"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [
+    "Recommended"
+  ],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 123,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 2,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2023-10-01",
+  "version": "Version 2",
+  "publishedAt": "2023-07-05",
+  "updatedAt": "2024-03-21",
+  "releasesCount": 1,
+  "daysSinceUpdate": 1006,
+  "maintenanceStatus": "stale",
+  "scopesCount": 11,
+  "fullAccessScopesCount": 8,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Data storage",
+      "description": "full access: view, create, edit and delete storages, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (basic)",
+      "description": "read user list and contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Open Channels",
+      "description": "full access: view, create, edit and delete connectors; view and edit Open Channel settings; manage Open Channel agents etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Contact center",
+      "description": "widgets: add, delete and edit widgets",
+      "accessLevel": "unknown"
+    },
+    {
+      "name": "Social Network",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    },
+    {
+      "name": "User custom fields",
+      "description": "full access: read, add, edit and delete custom fields inside user profiles",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Business Processes",
+      "description": "full access: view, create, edit and delete workflow actions, automation rules and triggers; view task list; run workflows",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Application embedding",
+      "description": "full access: view, create, edit and delete widgets",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Custom fields settings",
+      "description": "full access: view, create, edit and delete custom field settings for some of the modules",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": "https://firstmindsoftwaresolution.com/",
+  "supportEmails": [
+    "kynm@firstmindsoftwaresolution.com"
+  ],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://firstmindsoftwaresolution.com/"
+  ],
+  "supportText": null,
+  "shortDescription": "Zalo OA Integration with Bitrix CRM - Lead Generation",
+  "description": "You can serve your Zalo's customers via Bitrix Open Channel. Hence you don't need to use Zalo OA Chat directly and all chat historical data will be stored in Your Bitrix This application represents your Zalo Official Account to chat with your customers. We made a complete flow from customer serving to assigning tasks to your employee and more. Enjoy convenience it brings just by one click. Zalo OA: https://oa.zalo.me/home Zalo OA pricing: https://oa.zalo.me/home/pricing",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/423/893zcjp0ked591b4nxgjid7afojnb5fd/250_250_1/ZaloFirstMindIcon.jpg",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/bf1/dy1nbh7om8bci053z5w7245cdip6029j/1440_640_1/img3.png",
+    "https://util.bitrixsoft.com/upload/bx24vendor/9ca/o3ct34zv76l5nl3cw1nfx34ddu935vx6/img5.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/4d2/923enhowbo7n9j1re74s333lmnb3oyk3/1440_640_1/img9.png",
+    "https://util.bitrixsoft.com/upload/bx24vendor/0d0/s29o683tnjgrn05mojj48jma3llars1o/img2.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/89c/e6tfidbj0zdpdqh1aerb23tduoa9w9ly/1440_640_1/img10.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/245/1phwadwtjxaygfw728zls9wie72n9375/1440_640_1/img1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/937/lwj0a38s3cyakkim8b2g6cx862zvl6rz/1440_640_1/img8.PNG",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/ef6/tm91shmazboeddkf5zjc2k1qx68jqag4/1440_640_1/img6.PNG",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/588/u46e3uomzvpgukn3c3uwh9kynh0zbev7/1440_640_1/img7.PNG"
+  ],
+  "screenshotsCount": 9,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:58:58Z"
+},
+{
+  "recordType": "app",
+  "appId": "30397",
+  "appCode": "fale_fcil_apoio_admi.public_links",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Public Links",
+  "url": "https://www.bitrix24.com/apps/app/fale_fcil_apoio_admi.public_links/",
+  "partnerId": "14794159",
+  "partnerName": "Fale Fácil",
+  "partnerUrl": "https://www.bitrix24.com.br/partners/?ID=14794159",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Public Links"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 41,
+  "installTier": "<100",
+  "rating": 5,
+  "reviewsCount": 2,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 100,
+  "latestReviewAt": "2024-11-12",
+  "version": "Version 2",
+  "publishedAt": "2024-09-13",
+  "updatedAt": "2026-03-26",
+  "releasesCount": 1,
+  "daysSinceUpdate": 271,
+  "maintenanceStatus": "aging",
+  "scopesCount": 1,
+  "fullAccessScopesCount": 1,
+  "accessRiskLevel": "medium",
+  "scopes": [
+    {
+      "name": "Data storage",
+      "description": "full access: view, create, edit and delete storages, items and item fields",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [
+    "https://api.whatsapp.com/send?phone=558000500060"
+  ],
+  "supportLinks": [],
+  "supportText": null,
+  "shortDescription": "Create public links to your files.",
+  "description": "A simple application that allows you create public links that can be used in your email or WhatsApp automations, or in your email signature for free. Our app allows you to send up to 10 images of up to 500KB for free, and obtain public links, perfect for using in your automations.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/908/36o42sh9kru8wdv107t5xx5gu9m4smz7/250_250_1/public links (2).png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/b01/2n6v3xqa48mwoxx3jy19in7wega701yx/1440_640_1/21.14.35.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/6ec/gfw12lsh6l4qgq8h1xztigdlogp7cy3q/1440_640_1/21.13.54.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/f41/f7um3o3pf7sfqgdrohbgx7a71we6j90t/1440_640_1/Exemplo_en.png"
+  ],
+  "screenshotsCount": 3,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:58:59Z"
+},
+{
+  "recordType": "app",
+  "appId": "40823",
+  "appCode": "atevicom.payment",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Payment Calendar",
+  "url": "https://www.bitrix24.com/apps/app/atevicom.payment/",
+  "partnerId": "25807155",
+  "partnerName": "Atevi Systems LLC",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/25807155/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Payment Calendar"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 5568,
+  "installTier": "5000+",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-05-04",
+  "version": "1",
+  "publishedAt": "2025-10-13",
+  "updatedAt": "2025-10-13",
+  "releasesCount": 0,
+  "daysSinceUpdate": 435,
+  "maintenanceStatus": "stale",
+  "scopesCount": 1,
+  "fullAccessScopesCount": 1,
+  "accessRiskLevel": "medium",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": "https://atevisystems.com/personal/support/",
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://atevisystems.com/personal/support/"
+  ],
+  "supportText": null,
+  "shortDescription": "All invoices for the month on a convenient dashboard",
+  "description": "Your sales managers do not have to fill in any additional fields to get sales analyzed by the Payment Calendar. All analytics is based on already existing CRM invoice data. The application will give you a quick answer to two important questions: 1. When and who will pay you? Data visualization makes it easy to determine what payments are expected for each day, get weekly earnings, or check status of your invoices, with the ability to open quickly an invoice card. 2. Sales plan delivery The schedule of payments, consisting of superimposed daily data: - Optimal sales plan (Plan) - Minimum sales plan (Budget) - Expected incoming receivables for issued invoices (Forecast) - Already received payments (Paid) That allows you to understand at a glance to what extent the optimal sales plan for each day is being delivered. You can see on the chart which days were better or worse comparing to the optimal plan and understand whether the sales plan will be met, if the current payment dynamics continues. You can adjust: the value of the minimum and optimal sales plan for each month, personal status colors, weekends and working days. After the installation of the application, the field \"total cost\" is added to the invoice. After you fill in this field – the application will start to count your total income.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/4be/pd7uov4sw6xc4zvzfv289dx6wdfzgjll/250_250_1/ico_eng.jpg",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/42d/708k0v9q29qplwzfmiljv3g8owfjwsm4/1440_640_1/001 (1).png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/054/l1edeaciw2qwzys9t06fhowu5h0j5pcc/1440_640_1/002 (1).png",
+    "https://util.bitrixsoft.com/upload/bx24vendor/220/3g0hh5kdboe45bftw3expktfou7i0szy/003.png"
+  ],
+  "screenshotsCount": 3,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:58:59Z"
+},
+{
+  "recordType": "app",
+  "appId": "5973",
+  "appCode": "apikit.ikpi",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "KPI – Company Efficiency",
+  "url": "https://www.bitrix24.com/apps/app/apikit.ikpi/",
+  "partnerId": "8915719",
+  "partnerName": "APIK IT",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/8915719/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "KPI – Company Efficiency"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 2700,
+  "installTier": "1000-4999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2023-04-20",
+  "version": "Version 3",
+  "publishedAt": "2020-02-28",
+  "updatedAt": "2024-01-09",
+  "releasesCount": 2,
+  "daysSinceUpdate": 1078,
+  "maintenanceStatus": "stale",
+  "scopesCount": 8,
+  "fullAccessScopesCount": 6,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Tasks",
+      "description": "full access: view, create, edit and delete tasks, check lists, comments, files, dependencies, costs; view, create, edit and delete stages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Calendar",
+      "description": "full access: view, create, edit and delete calendars, calendar events, meetings, booking resources",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Telephony",
+      "description": "restricted access: view, create, edit and delete outgoing call lines; search CRM clients by phone number; view, create, edit and delete SIP lines; manage call info pane and view call statistics",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Workgroups",
+      "description": "full access: view, create, edit and delete workgroups; manage users",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Data storage",
+      "description": "full access: view, create, edit and delete storages, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (basic)",
+      "description": "read user list and contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Company structure",
+      "description": "full access: view, create, edit and delete departments",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [
+    "support@apik-it.com"
+  ],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [],
+  "supportText": null,
+  "shortDescription": "The KPI application helps to plan key performance indicators, observe the situation regarding implementation of the plan in real time, calculate bonuses e.t.c.!",
+  "description": "Track company performance in one click Evaluate detailed reports on key indicators over selected periods. Statistics for all the goals and the current results of the employee's performance are displayed on an interactive progress bar with bonus marks. These gamification techniques affect positively on your employees, motivate them and can make results easier to retain. Activity Charts Display charts on the main dashboard that allows to track your employees’ activity and productivity by minutes. Export data You can export the KPI statistics report to a XLS file. Types to succeed in performance and work for better Set the object parameters filter within entities, statuses, products, responsible persons, payers, etc. The more parameters you set, the more difficult it will be to achieve the goals. Result types are based on the main Bitrix24 entities: tasks, leads, deals, invoices, quotes, activities and calls. Entity percentage is an outstanding parameter that helps to compare key indicators within two entities. Individual settings You can set individual parameters — user fields — in order to achieve the right objectives and fulfill the needs of your company. Integrated approach to goal-setting Set goals for your employees within result types. Set a target indicator that the responsible should strive for. A goal can be short- and long-term. Use the copy function to reduce your time costs when creating new goals. Regular goals Set short- and long-term goals. A month, quarter or a year — set any period you want to automatically repeat them on a regular basis. Bonuses Reward your employees for good work and goals achievement. Set one-time, partial, proportional bonuses or payments for each goal accomplishment. Measure and track tasks execution Evaluate tasks execution by your IT-department. Set type results and goals within the Tasks entity. Count them by total number of executed tasks, spent or planned hours, projects and responsible employees, etc. It's very important to provide your clients with ready solutions on time. With the help of our App you can measure how employees meet deadlines. Unleash the potential of the employees who perform the efficient results when achieving the goals. Motivate sales managers Find professionals among the specialists of your sales department. Set ambitious goals but not unrealistic ones within the Deals, Invoices and Quotes entities. The most valuable employee would attempt to convince a customer to take some very special offer or raise the amount of a transaction. Analyze the high bounce rate of your managers and look for one who would need some additional Customer Negotiation Tactics and Relationships training. How does your call-center work Operators of your call center can contribute to the success of your company moving prospective clients towards being customers. In order to evaluate the efficiency set goals for them within the Calls or Leads entities. Configure the conditions for goal setting: outcoming and incoming calls, lead generation channels, performance in the negotiations, etc. Set the call duration condition to find out how an operator can keep clients engaged in the conversation. Payment settings and access rules Add users fr om the basic Employees platform and set payment options by periods. Administrator of the app can configure and set the employee permissions to the achievements of the colleagues, and also specify edit and view rules for the head of the company. Improve your company performance and succeed with KPI — Company Performance App for Bitrix24 KPI — Company Performance App for Bitrix24 is an automated performance management solution that helps you achieve key objectives and demonstrate the effectiveness of your employees. --- The app is available for free with no time limit, but with a limit of 5 users with active or archival goals. The link provides information on tariffs for a larger number of employees.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/update/7d7/250_250_1/faire_06.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/194/dmj5xifchaxyf5661nei40h2lfhd86e8/1440_640_1/1b73135a78.jpg"
+  ],
+  "screenshotsCount": 1,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:00Z"
+},
+{
+  "recordType": "app",
+  "appId": "15834",
+  "appCode": "integrations24.stripeintegration",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Stripe Integration",
+  "url": "https://www.bitrix24.com/apps/app/integrations24.stripeintegration/",
+  "partnerId": "5697281",
+  "partnerName": "Bitrix24 Integrations",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/5697281/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Stripe Integration"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 2281,
+  "installTier": "1000-4999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-07-09",
+  "version": "1",
+  "publishedAt": "2022-02-24",
+  "updatedAt": "2022-02-24",
+  "releasesCount": 0,
+  "daysSinceUpdate": 1762,
+  "maintenanceStatus": "stale",
+  "scopesCount": 6,
+  "fullAccessScopesCount": 5,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users",
+      "description": "full access: view, create, edit and delete users",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Online Store",
+      "description": "full access: view, create, edit and delete orders, order properties; order, shipment and payment statuses; view, create, edit and delete shopping cart items etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Payment systems",
+      "description": "full access: view, create, edit and delete CRM invoice payment systems and payment system handlers; online store orders",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Instant system messages (without access to service user channel)",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://helpdesk.bitrix24.com/open/17056078/",
+    "https://helpdesk.bitrix24.com/open/25301464/"
+  ],
+  "supportText": null,
+  "shortDescription": "The integration lets your customers pay you via Stripe",
+  "description": "Your customers can pay for invoices, deals and orders via the Stripe payment system . Accept payments via cards, wallets, instant bank transfers, cash payments and other alternative payment methods, all via a single integration. The list of options will differ depending on the country your customers are located in. Some of the available methods (for Europe, as an example) are card payments (Visa, Mastercard), iDeal bank transfers, WeChat Pay, EPS, Giropay, SEPA debit, Alipay and more . The app supports all the common Bitrix24 payments scenarios . Once your client receives a payment or invoice link, they will be able to pay for the order by clicking on one of the option button (with the name of a particular method enabled in Stripe app's settings). The invoice status in Bitrix24 will be changed automatically once the payment is processed by Stripe. Learn more The app works with Bitrix24 commercial plans only. Free plan users can test it during the trial period and then upgrade to a commercial subscription .",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/d39/jn5vroi56t2hp8y3bqpc9u9x4uvz6sc7/250_250_1/logo.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/749/0y5o2dqc3ft0cgrz7eq6wad5w2i4uk5h/1440_640_1/1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/c8e/m55sepd0v18onqmjhaqjurbotfvtmuas/1440_640_1/2.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/f27/wd66l0fqqps1mteqn9wn6hqnnonb0t8q/1440_640_1/3.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/52d/a2d6cspk9ut5k3p9g5086a90q4hsncct/1440_640_1/4.png"
+  ],
+  "screenshotsCount": 4,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:00Z"
+},
+{
+  "recordType": "app",
+  "appId": "15864",
+  "appCode": "bitrix.gds_leads_en",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Leads",
+  "url": "https://www.bitrix24.com/apps/app/bitrix.gds_leads_en/",
+  "partnerId": "23584931",
+  "partnerName": "Alaio, inc",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/23584931/",
+  "solutionType": "bi_report",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Leads"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 1707,
+  "installTier": "1000-4999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-07-02",
+  "version": "Version 2",
+  "publishedAt": "2021-12-22",
+  "updatedAt": "2023-04-18",
+  "releasesCount": 1,
+  "daysSinceUpdate": 1344,
+  "maintenanceStatus": "stale",
+  "scopesCount": 1,
+  "fullAccessScopesCount": 0,
+  "accessRiskLevel": "low",
+  "scopes": [
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://helpdesk.bitrix24.com/open/17056078/",
+    "https://helpdesk.bitrix24.com/open/25301464/"
+  ],
+  "supportText": null,
+  "shortDescription": "Leads as Google Looker Studio data source",
+  "description": "A Bitrix24 BI connector data source for Google Looker Studio that connects to the crm_lead table. Provides fields covering lead lifecycle, assignment, source attribution, status, and UTM parameters. No pre-built visualizations are included — the connection and data structure are already configured, and reports are built independently in Google Looker Studio.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/bx24vendor/1d6/04zhgrmupb1s7dlir43u612vv48ocba4/11.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/a7f/yd0q621t010xnaefuzi1xk404a0q1mob/1440_640_1/1 new.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/8a5/5hhwwl4d8lvynrkkrro21pswrtjlew6e/1440_640_1/2 new.png"
+  ],
+  "screenshotsCount": 2,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:01Z"
+},
+{
+  "recordType": "app",
+  "appId": "15868",
+  "appCode": "bitrix.pbi_leads_en",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Basic report on leads",
+  "url": "https://www.bitrix24.com/apps/app/bitrix.pbi_leads_en/",
+  "partnerId": "23584931",
+  "partnerName": "Alaio, inc",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/23584931/",
+  "solutionType": "bi_report",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Basic report on leads"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 1537,
+  "installTier": "1000-4999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 100,
+  "latestReviewAt": "2023-04-07",
+  "version": "1",
+  "publishedAt": "2021-12-22",
+  "updatedAt": "2021-12-22",
+  "releasesCount": 0,
+  "daysSinceUpdate": 1826,
+  "maintenanceStatus": "stale",
+  "scopesCount": 1,
+  "fullAccessScopesCount": 0,
+  "accessRiskLevel": "low",
+  "scopes": [
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://helpdesk.bitrix24.com/open/17056078/",
+    "https://helpdesk.bitrix24.com/open/25301464/"
+  ],
+  "supportText": null,
+  "shortDescription": "Analysis by status, conversion by source, responsible employee and and utm-tags",
+  "description": "A Bitrix24 BI connector data source for Power BI that connects to the crm_lead table. Provides 56 fields covering lead lifecycle, assignment, source attribution, status, and UTM parameters. No pre-built visualizations are included — the connection and data structure are already configured, and reports are built independently in Power BI.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/bx24vendor_app_media/yy4mkiy6xmfpolroozsom0cjmulniuy3/bitrix.pbi_leads_en_logo.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/0a2/qq3ebktfagu07mim7ycum8iiyglql20b/1440_640_1/1 new.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/618/cqavxtgvufw1r23zkkskcoftt4j29emt/1440_640_1/2 new.png",
+    "https://util.bitrixsoft.com/upload/bx24vendor/4ce/p956javc1t6aaegkgdb93pyxscztbguz/3.jpg"
+  ],
+  "screenshotsCount": 3,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:01Z"
+},
+{
+  "recordType": "app",
+  "appId": "15870",
+  "appCode": "bitrix.pbi_deals_en",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Deals",
+  "url": "https://www.bitrix24.com/apps/app/bitrix.pbi_deals_en/",
+  "partnerId": "23584931",
+  "partnerName": "Alaio, inc",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/23584931/",
+  "solutionType": "bi_report",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Deals"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 1488,
+  "installTier": "1000-4999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-07-23",
+  "version": "1",
+  "publishedAt": "2021-12-22",
+  "updatedAt": "2021-12-22",
+  "releasesCount": 0,
+  "daysSinceUpdate": 1826,
+  "maintenanceStatus": "stale",
+  "scopesCount": 1,
+  "fullAccessScopesCount": 0,
+  "accessRiskLevel": "low",
+  "scopes": [
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://helpdesk.bitrix24.com/open/17056078/",
+    "https://helpdesk.bitrix24.com/open/25301464/"
+  ],
+  "supportText": null,
+  "shortDescription": "Deals as PowerBI data source",
+  "description": "A Bitrix24 BI connector data source for Power BI that connects to the crm_deal table. Provides 52 fields covering deal lifecycle, pipeline stages, assignment, revenue, and source data. No pre-built visualizations are included — the connection and data structure are already configured, and reports are built independently in Power BI.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/bx24vendor/d35/wbzpqadzftmcngdd1rqjbkv7mh16mjhu/09.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/544/09clwvbavv9mrmsg0bs9c57nvaqeg1o8/1440_640_1/1 new.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/a04/117j3nhan9lrcacwkhqi8kcbjrpp90rp/1440_640_1/2 new.png"
+  ],
+  "screenshotsCount": 2,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:02Z"
+},
+{
+  "recordType": "app",
+  "appId": "12366",
+  "appCode": "dgtor.rest_activity",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "REST Activity - Expands business process capabilities",
+  "url": "https://www.bitrix24.com/apps/app/dgtor.rest_activity/",
+  "partnerId": "6745209",
+  "partnerName": "DGTOR",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/6745209/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "REST Activity - Expands business process capabilities"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 984,
+  "installTier": "500-999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 100,
+  "latestReviewAt": "2023-10-16",
+  "version": "Version 2",
+  "publishedAt": "2021-05-04",
+  "updatedAt": "2022-05-14",
+  "releasesCount": 1,
+  "daysSinceUpdate": 1683,
+  "maintenanceStatus": "stale",
+  "scopesCount": 37,
+  "fullAccessScopesCount": 27,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Tasks",
+      "description": "full access: view, create, edit and delete tasks, check lists, comments, files, dependencies, costs; view, create, edit and delete stages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users",
+      "description": "full access: view, create, edit and delete users",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Drive",
+      "description": "full access: view, create, edit and delete storages, folders and files",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Lists",
+      "description": "full access: view, create, edit and delete lists, sections, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Sites",
+      "description": "full access: view, create, edit and delete sites, blocks, site and block templates; publish and unpublish sites and site pages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Calendar",
+      "description": "full access: view, create, edit and delete calendars, calendar events, meetings, booking resources",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Intranet",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    },
+    {
+      "name": "Telephony",
+      "description": "restricted access: view, create, edit and delete outgoing call lines; search CRM clients by phone number; view, create, edit and delete SIP lines; manage call info pane and view call statistics",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Shipments",
+      "description": "full access: view, create, edit and delete shipments, extra services and shipment handlers for online store orders",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Feed (log)",
+      "description": "full access: add, edit and delete Feed posts, comments and recipients",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Workgroups",
+      "description": "full access: view, create, edit and delete workgroups; manage users",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Agreements",
+      "description": "restricted access: view agreements and add user consents",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Data storage",
+      "description": "full access: view, create, edit and delete storages, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Online Store",
+      "description": "full access: view, create, edit and delete orders, order properties; order, shipment and payment statuses; view, create, edit and delete shopping cart items etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Open Channels",
+      "description": "full access: view, create, edit and delete connectors; view and edit Open Channel settings; manage Open Channel agents etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (basic)",
+      "description": "read user list and contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Contact center",
+      "description": "widgets: add, delete and edit widgets",
+      "accessLevel": "unknown"
+    },
+    {
+      "name": "Cash registers",
+      "description": "full access: view, create, edit and delete cash registers and cash register handlers for online store orders",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "E-mail services",
+      "description": "full access: view, create, edit and delete email service descriptions",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Payment systems",
+      "description": "full access: view, create, edit and delete CRM invoice payment systems and payment system handlers; online store orders",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Face recognition",
+      "description": "full access: view, create and delete photos; identify employees and clients",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Company structure",
+      "description": "full access: view, create, edit and delete departments",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Messaging service",
+      "description": "full access: view, create, edit and delete message providers; read messages submitted for sending",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Business Processes",
+      "description": "full access: view, create, edit and delete workflow actions, automation rules and triggers; view task list; run workflows",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Document Generator",
+      "description": "full access: view, create, edit and delete document templates, documents, auto numbering templates, access permissions for templates and documents",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Commercial catalog",
+      "description": "full access: add, edit and delete commercial catalog, prices, products, estimates, warehouses etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "User custom fields",
+      "description": "full access: read, add, edit and delete custom fields inside user profiles",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Custom fields settings",
+      "description": "full access: view, create, edit and delete custom field settings for some of the modules",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Working Time Management",
+      "description": "restricted access: clock-in and clock-out times; enable and disable reporting; view reports",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Telephony (outbound calls)",
+      "description": "restricted access: make outgoing calls via built-in telephony",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Tasks (extended permissions)",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    },
+    {
+      "name": "Creating and managing Chat bots",
+      "description": "full access: view, create, edit and delete chatbots and their commands and messages; connect chatbots to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Robotic Process Automation (RPA)",
+      "description": "full access: view, add, edit and delete workflows, stages and timeline items; run activities",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Instant system messages (without access to service user channel)",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [
+    "support@dgtor.tech"
+  ],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [],
+  "supportText": null,
+  "shortDescription": "The application is designed to expand the functionality of business processes by accessing the Bitrix24 REST API.",
+  "description": "REST Activity is an application for extending the functionality of the standard Bitrix24 business process designer. Using the application, you can access the Bitrix24 REST API from business processes. What scenarios can be implemented: Create new invoice Return invoice data Get filter data from CRM Get filter data from Bitrix24 lists Create or change a calendar event Pause less than 10 minutes Send message to chat And much more The first version for sending requests and receiving data, uses only JSON (syntax sensitive). Examples can be found in the documentation. The first version is completely free. Plan for the second version: Increasing documentation and use cases Improvement of the application interface and actions in the designer of business processes Error handler",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/245/zur9mc7ojiq0td1jnievlyrqoeh8okk5/250_250_1/icon_ENG_600x600_copy.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/4b9/j3y4ho9q2kfq645c58fn9r3gn2ftcuz1/1440_640_1/1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/23d/6a9kxfk9zo481elw9n6acamlu5uabfo4/1440_640_1/2.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/dd1/1idzvm2vzre146m1b4lgmnsvbv6dgc7t/1440_640_1/3.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/598/8mc07fjvq4d95olqae7vwl2ch4soqq3d/1440_640_1/4.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/71a/zk1nwhwj1l4rodz81iz4es1ere4og7nn/1440_640_1/scr.jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/d4e/fnzo9d8gbwt39y7uj0hv1yndj94h4fc4/1440_640_1/6.png"
+  ],
+  "screenshotsCount": 6,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:06Z"
+},
+{
+  "recordType": "app",
+  "appId": "4515",
+  "appCode": "integrations24.skrill",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Skrill Integration",
+  "url": "https://www.bitrix24.com/apps/app/integrations24.skrill/",
+  "partnerId": "5697281",
+  "partnerName": "Bitrix24 Integrations",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/5697281/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Skrill Integration"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 892,
+  "installTier": "500-999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2025-10-20",
+  "version": "Version 6",
+  "publishedAt": "2018-04-05",
+  "updatedAt": "2023-10-24",
+  "releasesCount": 5,
+  "daysSinceUpdate": 1155,
+  "maintenanceStatus": "stale",
+  "scopesCount": 5,
+  "fullAccessScopesCount": 4,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Online Store",
+      "description": "full access: view, create, edit and delete orders, order properties; order, shipment and payment statuses; view, create, edit and delete shopping cart items etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Payment systems",
+      "description": "full access: view, create, edit and delete CRM invoice payment systems and payment system handlers; online store orders",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://helpdesk.bitrix24.com/open/17056078/",
+    "https://helpdesk.bitrix24.com/open/25301464/"
+  ],
+  "supportText": null,
+  "shortDescription": "Collect Skrill payments for Bitrix24 invoices, deals, and orders",
+  "description": "Skrill Integration lets customers pay invoices, deals, and orders directly fr om Bitrix24 payment links. It helps teams collect revenue faster and keeps payment status updated in CRM automatically after successful checkout. Why businesses use it When payment tracking happens outside CRM, teams lose time on manual checks and follow-ups. This integration keeps payment collection and status visibility in one place, so sales and finance can work from the same up-to-date data. Business value Accept Skrill-supported payment methods, including cards, wallets, bank transfers, cash, and alternatives Share payment links from Bitrix24 for faster, simpler checkout Support common payment flows for invoices, deals, and orders Keep invoice/payment status automatically synced in CRM Common use cases Send an invoice payment link and collect payment via Skrill Accept payments for deals and orders without leaving Bitrix24 workflows Offer country-specific local payment options wh ere available Track payment completion in CRM without manual status updates How it works Enable Skrill in app settings, connect your Skrill Business account credentials, and send payment or invoice links from Bitrix24. Customers complete payment on Skrill, and Bitrix24 updates the related status after confirmation. The app works with Bitrix24 commercial plans only. Free plan users can test it during the trial period and then upgrade to a commercial subscription . FAQ We can’t connect Skrill in Bitrix24. What should we check first? Make sure you have a registered and verified **Skrill Business** account. Without verification, connection and live payment setup may fail. We saved settings, but we’re unsure if credentials are correct. What do we need to enter? Use your Skrill merchant/logon email in the integration settings. After saving valid credentials, available payment methods load automatically. Customers are redirected to a Skrill page and some methods are missing — is that normal? Yes. Redirect to Skrill Quick Checkout is expected for secure hosted payment. Available methods can vary by customer country and Skrill availability rules.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/bx24vendor/776/qd61yb0wscszjdqy7y61hit024w3lwgw/Skrill.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/2e6/z9seldcc1gwx56a6wu23skhpsmp7edfs/1440_640_1/1 new.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/012/cgpgqn5h6ex0gll4ndmi91havmy9yayc/1440_640_1/2 new.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/3ff/yhslo279ck05deazh3td0ra5ah3ue880/1440_640_1/3.jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/eeb/kccx56o6qzq3u5dz3duulthdun4zsnfw/1440_640_1/4.jpg"
+  ],
+  "screenshotsCount": 4,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:13Z"
+},
+{
+  "recordType": "app",
+  "appId": "10699",
+  "appCode": "supportpl_sp_z_oo.invoicing",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Invoicing",
+  "url": "https://www.bitrix24.com/apps/app/supportpl_sp_z_oo.invoicing/",
+  "partnerId": "6716713",
+  "partnerName": "MEDIASOL Sp. z o.o.",
+  "partnerUrl": "https://www.bitrix24.pl/partners/?ID=6716713",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Invoicing"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 563,
+  "installTier": "500-999",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2025-12-12",
+  "version": "Version 2",
+  "publishedAt": "2021-05-14",
+  "updatedAt": "2025-05-22",
+  "releasesCount": 1,
+  "daysSinceUpdate": 579,
+  "maintenanceStatus": "stale",
+  "scopesCount": 13,
+  "fullAccessScopesCount": 10,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Tasks",
+      "description": "full access: view, create, edit and delete tasks, check lists, comments, files, dependencies, costs; view, create, edit and delete stages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Drive",
+      "description": "full access: view, create, edit and delete storages, folders and files",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Lists",
+      "description": "full access: view, create, edit and delete lists, sections, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Agreements",
+      "description": "restricted access: view agreements and add user consents",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Data storage",
+      "description": "full access: view, create, edit and delete storages, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Company structure",
+      "description": "full access: view, create, edit and delete departments",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Document Generator",
+      "description": "full access: view, create, edit and delete document templates, documents, auto numbering templates, access permissions for templates and documents",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Commercial catalog",
+      "description": "full access: add, edit and delete commercial catalog, prices, products, estimates, warehouses etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Application embedding",
+      "description": "full access: view, create, edit and delete widgets",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Tasks (extended permissions)",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    }
+  ],
+  "supportWebsite": "https://support.pl/aplikacje/",
+  "supportEmails": [
+    "b24@support.pl"
+  ],
+  "supportPhones": [
+    "+48 226022810"
+  ],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://support.pl/aplikacje/",
+    "https://cloud.bitrix24.pl/online/apps-help"
+  ],
+  "supportText": null,
+  "shortDescription": "The solution enables the automation of processing incoming and outgoing invoices, including their registration, data recognition, and cost allocation. The system utilizes neural networks for automatic field completion and ensures convenient document management at all stages. Features include invoicing, cost allocation by centers and expense types, as well as integration with external accounting systems. Start your free 14-day trial period. Cost per year €360 (netto)",
+  "description": "The invoice processing application in Bitrix24 allows automating routine processes related to registration, processing, and cost allocation. Thanks to modern technologies such as neural networks and OCR, working with documents becomes simpler, faster, and more efficient. Invoice Field Recognition System (OCR) A neural network has been developed to automate document processing. It recognizes invoice fields, reads the information, and automatically transfers it to the corresponding fields in the Bitrix24 application. This eliminates the need for manual data entry, minimizes errors, and allows for convenient segmentation and filtering of documents for further work. Cost Allocation by Cost Centers The application allows dividing the invoice amount into parts and assigning each part to a specific cost center, expense type, deal, or project. Cost Center: A unique entity associated with specific expenses. For example, these could be departments (marketing, development, etc.) or company activities (software development, employee recruitment, license sales). Expense Types: General expense categories such as server rental, promotion costs, and others. Detailed Invoice Processing and Flexible Editing The application interface is designed for convenient document handling at all stages. Features include: - Stages of invoice verification by managers and accounting. - Notifications based on the document date. - Flexible data editing. - Mandatory fields for completion. - Viewing change history. - Quick document preview. - Printing capability. Key Features of the Application - Automatic Data Recognition: A neural network reads information from invoices and fills in the corresponding fields. - Cost Allocation: The ability to allocate amounts by cost centers, expense types, projects, and companies. - Data Export: Integration with external accounting systems, such as Optima (for Poland). - Document Registration: Manual or automatic document upload from a network drive or email. - Two Processing Directions: Incoming and outgoing invoices. - Advanced Search: Search across all fields describing the document. - Assigning Responsible Persons: Automatic or manual assignment of employees for document processing. - Adding Metrics: The ability to add brief descriptions of documents. - Convenient Viewing: Quick access to documents at any stage of processing. - Document Merging: The ability to merge multiple documents into one file. - Tagging: For convenient classification and search. - Archiving: Storing processed documents in an archive with the ability to comment and view change history. _____________________________________ Advantages The application significantly simplifies document handling, minimizes errors, and saves employees' time. It adapts to the company's needs, making it a universal tool for automating invoice processing. Ready to adapt the functionality to your needs! _____________________________________ Start your free 14-day trial period. Cost per year €360 (netto): Buy license key.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/yrdh6ebb2zgk7oh3cihx54nhoiayolql/250_250_1/supportpl_sp_z_oo.invoicing_logo.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/0fd/1440_640_1/e7.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/a62/1440_640_1/e3.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/853/1440_640_1/e4.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/288/1440_640_1/e1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/3b2/1440_640_1/e8.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/4c0/1440_640_1/eng5.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/788/1440_640_1/e5.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/c45/9kajml9788p07q8rfw1o6kpq84w13rjh/1440_640_1/screen1.jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/b7f/d7tg18mowou30d51mtdcurg65yur1fa0/1440_640_1/screen2.jpg"
+  ],
+  "screenshotsCount": 9,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:21Z"
+},
+{
+  "recordType": "app",
+  "appId": "9647",
+  "appCode": "integrations24.squareup",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Squareup",
+  "url": "https://www.bitrix24.com/apps/app/integrations24.squareup/",
+  "partnerId": "5697281",
+  "partnerName": "Bitrix24 Integrations",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/5697281/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Squareup"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 480,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-07-10",
+  "version": "Version 2",
+  "publishedAt": "2020-08-27",
+  "updatedAt": "2023-10-25",
+  "releasesCount": 1,
+  "daysSinceUpdate": 1154,
+  "maintenanceStatus": "stale",
+  "scopesCount": 6,
+  "fullAccessScopesCount": 4,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Online Store",
+      "description": "full access: view, create, edit and delete orders, order properties; order, shipment and payment statuses; view, create, edit and delete shopping cart items etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Payment systems",
+      "description": "full access: view, create, edit and delete CRM invoice payment systems and payment system handlers; online store orders",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Instant system messages (without access to service user channel)",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://helpdesk.bitrix24.com/open/17056078/",
+    "https://helpdesk.bitrix24.com/open/25301464/"
+  ],
+  "supportText": null,
+  "shortDescription": "Accept Bitrix24 payments via Squareup",
+  "description": "Squareup lets customers pay for invoices, deals, and orders via Squareup and updates the invoice status in Bitrix24 after payment. Why businesses use it Payment collection slows down when checkout is disconnected from CRM. This integration keeps payment links, customer checkout, and status tracking in one workflow, helping sales and finance stay aligned and move faster. Business value • Accept card and wallet payments such as Google Pay, Apple Pay, Afterpay/Clearpay, and Cash App Pay via Squareup. • Support common Bitrix24 payment scenarios. • Send payment links that customers can pay via Squareup. • Update invoice status automatically after payment. Common use cases • Send an invoice link and collect payment via Squareup. • Offer Squareup payment options to customers. • Accept payments for deals and orders in Bitrix24. • Keep payment status synchronized with CRM. How it works Configure Squareup (including location ID), enable payment methods, and send payment or invoice links. Payments are processed by Squareup and invoice status updates in Bitrix24 automatically. FAQ We can’t connect Squareup in Bitrix24. What credentials are required? Use Application ID, Access Token, and Location ID from your Squareup developer dashboard. If any value is missing or invalid, the connection will not complete. We want to test before going live. Can we run this safely in sandbox? Yes. Start with Squareup sandbox keys to validate your flow, then switch to production keys when you are ready for live customer payments. We need to control which payment options customers see. Is that possible? Yes. After API keys are saved, methods are enabled by default, but you can enable or disable specific methods. Disabled methods are hidden from all payment options.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/bx24vendor/662/logo(4).png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/ba3/i1l576t2fk710ci7te3kjoxwanvss8u7/1440_640_1/image (4).jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/674/2zlrqz32pt9rityt80j9rwsqp8lffubr/1440_640_1/image (5).jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/1d0/tjrzwmbhr0c5rnqoqpu131d377yfj0ks/1440_640_1/3.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/f35/jluriu5g1zird00pppa0wgbpjf4s06yf/1440_640_1/4.png"
+  ],
+  "screenshotsCount": 4,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:30Z"
+},
+{
+  "recordType": "app",
+  "appId": "4087",
+  "appCode": "integrations24.braintree",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Braintree Integration",
+  "url": "https://www.bitrix24.com/apps/app/integrations24.braintree/",
+  "partnerId": "5697281",
+  "partnerName": "Bitrix24 Integrations",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/5697281/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Braintree Integration"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 382,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-07-10",
+  "version": "Version 4",
+  "publishedAt": "2017-12-11",
+  "updatedAt": "2022-08-31",
+  "releasesCount": 3,
+  "daysSinceUpdate": 1574,
+  "maintenanceStatus": "stale",
+  "scopesCount": 5,
+  "fullAccessScopesCount": 4,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Online Store",
+      "description": "full access: view, create, edit and delete orders, order properties; order, shipment and payment statuses; view, create, edit and delete shopping cart items etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Payment systems",
+      "description": "full access: view, create, edit and delete CRM invoice payment systems and payment system handlers; online store orders",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (minimum)",
+      "description": "read user list and names without contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Chat and Notifications",
+      "description": "full access: view, create, edit and delete chats and messages; connect users to chats; edit chats; read all chat messages",
+      "accessLevel": "full"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://helpdesk.bitrix24.com/open/17056078/",
+    "https://helpdesk.bitrix24.com/open/25301464/"
+  ],
+  "supportText": null,
+  "shortDescription": "Take payment for Bitrix24 online invoices via Braintree",
+  "description": "Braintree Integration enables customers to pay Bitrix24 online invoices through the Braintree payment system and updates invoice status after payment. Why businesses use it Finance and operations teams lose time when invoice state in the CRM does not match the gateway. Wiring Braintree directly into invoice links closes that gap and gives sales a trustworthy view of cash collection. Business value Fewer “was this paid?” conversations between sales and finance Sandbox mode for safe end-to-end testing before live charges Braintree checkout embedded in the invoice payment flow Automatic CRM updates when Braintree confirms settlement Common use cases Send an invoice link and get paid via Braintree. Test payments in sandbox before going live. Process invoice payments without leaving Bitrix24. How it works Enter Merchant ID, Public Key, Private Key, and Merchant Account ID, choose Sandbox or Production, then create an invoice and send the payment link. The invoice status updates after Braintree confirms payment. The app works with Bitrix24 commercial plans only. Free plan users can test it during the trial period and then upgrade to a commercial subscription . FAQ We can’t connect Braintree in Bitrix24. What should we check first? Verify that you entered all required credentials correctly: **Merchant ID**, **Merchant Account ID**, **Public Key**, and **Private Key** from your Braintree account. We want to test safely before charging real customers. Can we do that? Yes. Use a **Braintree sandbox account** to test your full payment flow first. Switch to production credentials only when you are ready for live transactions. How do we control whether payments run in test or live mode? In the app settings, choose **Transaction processing mode**: **Test** for sandbox or **Live** for production. This lets you switch environments without changing your page flow.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/bx24vendor/01a/7ibxqsnmmlo4l0mz1i6bs5956b21grt2/Braintree Integration.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/efc/hsxwxhcw4vbkrybaffn4i028ea8zyl2l/1440_640_1/1 new.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/799/mhxkpfo44z6lc13gkmfqfaw1dhtleuoa/1440_640_1/2 new.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/676/pp4htgmidekoklbwrtyw1epmpo063akx/1440_640_1/3.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/dd7/c7ivumslg2diwy7vstblvi2759yua5rj/1440_640_1/4.png"
+  ],
+  "screenshotsCount": 4,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:37Z"
+},
+{
+  "recordType": "app",
+  "appId": "35383",
+  "appCode": "boguni_consulting.app1",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "SalesLens",
+  "url": "https://www.bitrix24.com/apps/app/boguni_consulting.app1/",
+  "partnerId": "16955423",
+  "partnerName": "Optim24",
+  "partnerUrl": "https://www.bitrix24.ae/partners/?ID=16955423",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "SalesLens"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 321,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2025-05-15",
+  "version": "1",
+  "publishedAt": "2025-04-09",
+  "updatedAt": "2025-04-09",
+  "releasesCount": 0,
+  "daysSinceUpdate": 622,
+  "maintenanceStatus": "stale",
+  "scopesCount": 1,
+  "fullAccessScopesCount": 0,
+  "accessRiskLevel": "low",
+  "scopes": [
+    {
+      "name": "BI analytics connector",
+      "description": "add BI dashboards",
+      "accessLevel": "unknown"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [
+    "support@b24.pro"
+  ],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [],
+  "supportText": null,
+  "shortDescription": "Discover clear, intuitive charts to track your company's sales trends and highlight top-performing deal sources. Quickly understand your sales performance and revenue growth.",
+  "description": "Discover the power of clear, intuitive charts to easily track your company's sales trends. Our dashboard helps you quickly see how your sales and revenue change over time, highlighting your top-performing deal sources so you can boost your business growth What You'll Find in the Dashboard: Сount of deals (total) Count of deals (successful) Count of deals (progress) Count of deals (unsuccessful) Opportunity of successful deals ($) Opportunity of in progress deals ($) Opportunity of unsuccessful deals ($) Average receipt for successful deals Conversion of successful deals Successful deals processing cycle Deals on managers (total) Deals on managers (successful) Deals on managers (unsuccessful) Deals on managers (progress) Deals on managers (Average receipt) Deals on managers (Opportunity of successful deals) Deals on managers (conversion) Deals on source Deals on category Details of deals: deal date_create closedate assigned_by_name category_name source_name opportunity contact company Getting started is simple! This dashboard is available through BI Builder. Just request installation, and we'll handle the rest—no setup required on your end. Once installed, you’ll immediately see the dashboard in your menu (requires BI Builder in your subscription). Download the app today and take control of your sales insights!",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/bx24vendor/7b7/dp9onk6p1j0aau5ju4ntnhgkrutafq89/dream_TradingCard (13).jpg",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/ha5phlhrn32ymi5796sr4mg0ixmlrpv3/1440_640_1/boguni_consulting.app1_screenshot_1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/20nk6smyu13g9ntprsfdq7p8b2hqsjjv/1440_640_1/boguni_consulting.app1_screenshot_2.jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/ot1vlpje27f90cbfumbl9d6ub5khn75q/1440_640_1/boguni_consulting.app1_screenshot_3.jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/3yu6izkf7frer07ar6ktl46ji6u0ddkd/1440_640_1/boguni_consulting.app1_screenshot_4.jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/wm3zbpkolaig319df9z30sbpc8j2q91b/1440_640_1/boguni_consulting.app1_screenshot_5.jpg",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/mzdywkusdyxmsu44yz5tbrj9th4zy6h1/1440_640_1/boguni_consulting.app1_screenshot_6.png"
+  ],
+  "screenshotsCount": 6,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:43Z"
+},
+{
+  "recordType": "app",
+  "appId": "24343",
+  "appCode": "bpm_consulting.exportapp",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Export App",
+  "url": "https://www.bitrix24.com/apps/app/bpm_consulting.exportapp/",
+  "partnerId": "6716713",
+  "partnerName": "MEDIASOL Sp. z o.o.",
+  "partnerUrl": "https://www.bitrix24.pl/partners/?ID=6716713",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Export App"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": true,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": false,
+  "installs": 197,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 100,
+  "latestReviewAt": "2025-06-20",
+  "version": "Version 2",
+  "publishedAt": "2024-03-22",
+  "updatedAt": "2025-04-07",
+  "releasesCount": 1,
+  "daysSinceUpdate": 624,
+  "maintenanceStatus": "stale",
+  "scopesCount": 12,
+  "fullAccessScopesCount": 8,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Tasks",
+      "description": "full access: view, create, edit and delete tasks, check lists, comments, files, dependencies, costs; view, create, edit and delete stages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Lists",
+      "description": "full access: view, create, edit and delete lists, sections, items and item fields",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Sites",
+      "description": "full access: view, create, edit and delete sites, blocks, site and block templates; publish and unpublish sites and site pages",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Telephony",
+      "description": "restricted access: view, create, edit and delete outgoing call lines; search CRM clients by phone number; view, create, edit and delete SIP lines; manage call info pane and view call statistics",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Workgroups",
+      "description": "full access: view, create, edit and delete workgroups; manage users",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (basic)",
+      "description": "read user list and contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Social Network",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    },
+    {
+      "name": "Company structure",
+      "description": "full access: view, create, edit and delete departments",
+      "accessLevel": "full"
+    },
+    {
+      "name": "User custom fields",
+      "description": "full access: read, add, edit and delete custom fields inside user profiles",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Commercial catalog",
+      "description": "full access: add, edit and delete commercial catalog, prices, products, estimates, warehouses etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Working Time Management",
+      "description": "restricted access: clock-in and clock-out times; enable and disable reporting; view reports",
+      "accessLevel": "restricted"
+    }
+  ],
+  "supportWebsite": "https://support.pl/aplikacje/",
+  "supportEmails": [
+    "b24@support.pl"
+  ],
+  "supportPhones": [
+    "+48 226022810"
+  ],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://support.pl/aplikacje/",
+    "https://cloud.bitrix24.pl/online/apps-help"
+  ],
+  "supportText": null,
+  "shortDescription": "Take data management to a new level with our app for instant data upload to Google Tables. Create appealing dashboards across various tools, facilitating strategic decision-making. Our intuitive application ensures a seamless transition from data upload to dashboard creation, providing control and maximum efficiency. Transform your analytical capabilities with our unique tool.",
+  "description": "Discover the world of convenient data management with our application for uploading data to Google Tables. Instantly import, structure data, and create the perfect space for maximum productivity. Raise the standards of your business by crafting captivating dashboards across various tools. Our intuitive interface simplifies the creation of visually appealing dashboards, turning data into strategic decisions. Whether you're a pro or a novice, our application ensures a smooth transition from data upload to dashboard creation. Take control of your data and create a space for success. Seize the unique opportunity to elevate your analytical capabilities to a new level.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/k36yl8juc37iwvq5s5uqdnxit8uyrujq/250_250_1/bpm_consulting.exportapp_logo.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/2j0g00m1k1axtk25no2m9h69cuag3h1m/1440_640_1/bpm_consulting.exportapp_screenshot_1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/ead1n32mg2w1yjcnxn4quygcbibqq7sf/1440_640_1/bpm_consulting.exportapp_screenshot_2.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor_app_media/goqpfesfqmxqs54fm1izyu7m2q863lkz/1440_640_1/bpm_consulting.exportapp_screenshot_3.png"
+  ],
+  "screenshotsCount": 3,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T07:59:50Z"
+},
+{
+  "recordType": "app",
+  "appId": "29867",
+  "appCode": "remarkdigital.rules",
+  "region": "com",
+  "domain": "www.bitrix24.com",
+  "title": "Rules",
+  "url": "https://www.bitrix24.com/apps/app/remarkdigital.rules/",
+  "partnerId": "16207589",
+  "partnerName": "Remark",
+  "partnerUrl": "https://www.bitrix24.com/apps/partner/16207589/",
+  "solutionType": "application",
+  "primaryCategory": "crm",
+  "categories": [
+    "crm",
+    "Sales and CRM"
+  ],
+  "breadcrumbs": [
+    "Home",
+    "Sales and CRM",
+    "Rules"
+  ],
+  "pricingType": "free",
+  "pricePolicyCode": "FREE",
+  "pricePolicyLabel": "Free",
+  "isFree": true,
+  "bySubscription": false,
+  "hasInAppPurchases": false,
+  "priceAmount": null,
+  "currency": null,
+  "hasDiscount": false,
+  "labels": [
+    "Mobile"
+  ],
+  "isPremium": false,
+  "premiumUntil": null,
+  "mobileSupported": true,
+  "installs": 195,
+  "installTier": "100-499",
+  "rating": 5,
+  "reviewsCount": 1,
+  "ratingBreakdown": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "positiveRate": 100,
+  "negativeRate": 0,
+  "developerReplyRate": 0,
+  "latestReviewAt": "2024-09-10",
+  "version": "1",
+  "publishedAt": "2024-08-23",
+  "updatedAt": "2024-08-23",
+  "releasesCount": 0,
+  "daysSinceUpdate": 851,
+  "maintenanceStatus": "stale",
+  "scopesCount": 8,
+  "fullAccessScopesCount": 5,
+  "accessRiskLevel": "high",
+  "scopes": [
+    {
+      "name": "CRM",
+      "description": "full access: view, create, edit and delete leads, contacts, companies, deals, invoices, quotes, activities, user fields etc.",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Users (basic)",
+      "description": "read user list and contact information",
+      "accessLevel": "read"
+    },
+    {
+      "name": "Business Processes",
+      "description": "full access: view, create, edit and delete workflow actions, automation rules and triggers; view task list; run workflows",
+      "accessLevel": "full"
+    },
+    {
+      "name": "User custom fields",
+      "description": "full access: read, add, edit and delete custom fields inside user profiles",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Mobile application",
+      "description": "restricted access: add user interfaces to Bitrix24 mobile app",
+      "accessLevel": "restricted"
+    },
+    {
+      "name": "Document Generator",
+      "description": "full access: view, create, edit and delete document templates, documents, auto numbering templates, access permissions for templates and documents",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Application embedding",
+      "description": "full access: view, create, edit and delete widgets",
+      "accessLevel": "full"
+    },
+    {
+      "name": "Tasks (extended permissions)",
+      "description": "not used in applications",
+      "accessLevel": "unknown"
+    }
+  ],
+  "supportWebsite": null,
+  "supportEmails": [],
+  "supportPhones": [],
+  "supportTelegram": [],
+  "supportWhatsApp": [],
+  "supportLinks": [
+    "https://remark.bitrix24.com/online/apps"
+  ],
+  "supportText": null,
+  "shortDescription": "Flexible Configuration of Rules in CRM",
+  "description": "The Rules App allows you to set any conditions for populating entities in CRM. You don't need to know a programming language to create a rule: simply write the condition in the \"Prompt\" field, and our AI assistant will generate it automatically. How it works: Create a field in the entity card and go to Settings. In the Prompt window, describe what you want to check when moving the entity, such as whether a business process has been initiated, whether a comment has been made, whether the manager has started the workday, etc. Generate the code and click check. If the rule works correctly, click save. In \"Mandatory at Stages,\" select the stages where the check is required. Now, when moving to the desired stage, a pop-up window will appear for the user to verify the conditions. Expand the platform's functionality with us: set simple, medium, and complex checks when populating Leads and Deals and moving them through sales funnels. Use cases and ready-made solutions: Rule 1: The entity card must have either a phone number or an email address filled in. Prompt: The contact must have a phone number filled in. Rule 2: The deal has passed all approvals – there should be no active business processes for the entity. Prompt: The deal should have no active business processes. Rule 3: The task of the business process has been completed. Prompt: The business process task must be completed, otherwise, an error should be displayed. Rule 4: Leads cannot be moved if the employee hasn't started the workday. Prompt: The user must start the workday, otherwise, an error should be displayed. Rule 5: The deal cannot be moved if the contact and company details are not filled in. Prompt: The contact and company details must be filled in, otherwise, an error should be displayed. The generated code, as well as other rules and prompts, can be found in our documentation. Short installation guide for the app: Install the app. Create a new field in the entity card with the \"Rule\" type. Click on \"Configure.\" Select data sources and click \"Save.\" Describe the rule in words in the \"Prompt\" field. Generate the rule code, click check, and save it. A full guide on using the app is available via the link.",
+  "installInstructions": null,
+  "iconUrl": "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/33c/cf0gs01zcuz8hfo5jziu889c0t53cz7c/250_250_1/vertic.png",
+  "screenshots": [
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/bf8/o03hb3nhttb4c0om04i6ox72sgznj2vx/1440_640_1/1.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/434/lv4zcr5z3311v1810gp40oe6uwo86mtv/1440_640_1/2.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/dfc/kgj5sv7e6lwsh53tonkcm5c5yzh8s8b8/1440_640_1/3.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/2fd/gg3sm0iwgkk1dmy8rdbclymzk2c49oj4/1440_640_1/4.png",
+    "https://util.bitrixsoft.com/upload/resize_cache/bx24vendor/b32/iyxm7p7buifykj7nid03phefr4vh13ug/1440_640_1/5.png"
+  ],
+  "screenshotsCount": 5,
+  "changelog": [],
+  "reviews": [],
+  "changes": null,
+  "scrapedAt": "2026-12-22T08:00:00Z"
+}]
