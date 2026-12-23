@@ -5,15 +5,15 @@
 ![Proxy](https://img.shields.io/badge/Proxy-Not%20required-success.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-Sample exports, screenshots, and two minimal client scripts for the Bitrix24 Marketplace Scraper on Apify (`lenivich/bitrix24-marketplace-scraper`). It extracts app listings, install counts, pricing flags, REST API permission scopes, maintenance metrics, and developer contacts across 21 regional Bitrix24 storefronts via `httpx` and `beautifulsoup4` (no headless browser, proxy off by default).
+Sample exports, screenshots, and two minimal client scripts for the **Bitrix24 Marketplace Scraper** on Apify (`lenivich/bitrix24-marketplace-scraper`). It extracts app listings, install counts, pricing flags, REST API permission scopes, maintenance metrics, and developer contacts across 21 regional Bitrix24 storefronts via `httpx` and `beautifulsoup4` (no headless browser, proxy off by default).
 
-Run it on Apify: [Bitrix24 Marketplace Scraper](https://apify.com/lenivich/bitrix24-marketplace-scraper)
+**🚀 Run it on Apify:** [Bitrix24 Marketplace Scraper](https://apify.com/lenivich/bitrix24-marketplace-scraper)
 
 ![Bitrix24 Marketplace Scraper dataset overview](assets/2.png)
 
-> Only docs, sample files, and client scripts live here. The actor runs on Apify and its source code stays private.
+> 📌 **Repo scope:** only docs, sample files, and client scripts live here. The actor runs on Apify and its source code stays private.
 
-## Files
+## 📂 Repository contents
 
 - [Dataset JSON](samples/dataset_bitrix24-marketplace-scraper_2026-12-22_08-00-01-152.json): 20 CRM apps from a default browse run (63 top-level fields)
 - [Dataset CSV](samples/dataset_bitrix24-marketplace-scraper_2026-12-22_08-00-01-152.csv): raw Apify CSV export of the same run (20 rows, 186 columns, ~76 KB)
@@ -21,15 +21,15 @@ Run it on Apify: [Bitrix24 Marketplace Scraper](https://apify.com/lenivich/bitri
 - [Dataset screenshot](assets/2.png) and [input UI screenshot](assets/3.png)
 - [Python script](examples/run.py) (`apify-client`) and [cURL script](examples/run.sh)
 
-Apify flattens nested arrays in CSV exports, so `scopes` expands into `scopes/0/...`, `scopes/1/...`, etc. Because one app in this sample declares 37 API scopes, 63 JSON keys flatten into 186 CSV columns. Stick to JSON if you parse data in code.
+> ⚠️ **CSV flattening tip:** Apify flattens nested arrays in CSV exports, so `scopes` expands into `scopes/0/...`, `scopes/1/...`, etc. Because one app in this sample declares 37 API scopes, **63 JSON keys flatten into 186 CSV columns**. Stick to JSON if you parse data in code.
 
-## Quick start
+## ⚡ Quick start
 
 Grab your API token in Apify Console (`Settings -> API & Integrations`) and export it as `APIFY_TOKEN`. Do not hardcode or commit it.
 
 **Apify Console:** open [Bitrix24 Marketplace Scraper](https://apify.com/lenivich/bitrix24-marketplace-scraper), pick a region, category, sort order, and `Max Results`, then click Start. Export JSON, CSV, JSONL, Excel, XML, RSS, or HTML Table from the Dataset tab, and download `MARKET_SUMMARY` from Key-Value Store.
 
-**Python:**
+**🐍 Python:**
 
 ```bash
 pip install apify-client
@@ -37,7 +37,7 @@ export APIFY_TOKEN="your_apify_token"
 python3 examples/run.py
 ```
 
-**cURL:**
+**💻 cURL:**
 
 ```bash
 export APIFY_TOKEN="your_apify_token"
@@ -48,7 +48,7 @@ Both scripts write to `output.json` by default, or to a custom path passed as th
 
 ![Bitrix24 Marketplace Scraper input UI](assets/3.png)
 
-## Default input
+## ⚙️ Default input
 
 Used by both scripts and the sample dataset:
 
@@ -86,13 +86,14 @@ Used by both scripts and the sample dataset:
 
 </details>
 
-## Sample snapshot
+## 📊 Sample snapshot & output fields
 
 The files in `samples/` come from a default 20-app `crm` run on the `com` storefront in December 2026 (`Overview`, `Apps & Integrations`, `Developers (B2B)`, `Security & API Scopes`, `All fields` views in Apify UI). Live installs, update dates, and catalog totals shift over time, so check [MARKET_SUMMARY.json](samples/MARKET_SUMMARY.json) and the JSON dataset for exact figures.
 
-> **Pricing note:** even though all 20 sample apps are labeled `free`, half of them set `hasInAppPurchases: true` (and some list actual USD/EUR pricing inside the description text).
+> 💡 **Pricing note:** even though all 20 sample apps are labeled `free`, half of them set `hasInAppPurchases: true` (and some list actual USD/EUR pricing inside the description text).
 
-## Output fields (63 top-level keys)
+<details>
+<summary>📦 <b>All 63 top-level output fields (click to expand)</b></summary>
 
 | Group | Fields |
 | :--- | :--- |
@@ -110,11 +111,13 @@ The files in `samples/` come from a default 20-app `crm` run on the `com` storef
 
 Quick glossary for the less obvious keys: `installTier` groups installs into ranges (`500-999`, etc.), `maintenanceStatus` flags `active`/`aging`/`stale` from `daysSinceUpdate`, `accessRiskLevel` (`low`/`medium`/`high`) reflects `fullAccessScopesCount`, and `changes` records diffs (including `installsDelta`) on monitored runs. In this free-apps sample, `priceAmount`, `currency`, `premiumUntil`, `supportText`, `installInstructions`, and `changes` are `null`, while `supportTelegram`, `changelog`, and `reviews` are empty arrays.
 
-## Good to know & MCP
+</details>
 
-- No proxy or Bitrix24 account needed on public pages.
-- `onlyChanged: true` skips unchanged records when `stateStoreName` is set, but `apify-actor-start` still applies once per run.
-- `bitrix24.ae` redirects to `.com`, so `ae` requests automatically route to `com`.
+## 📌 Good to know & MCP
+
+- **🔓 No proxy or Bitrix24 account needed** on public pages.
+- **🔁 Monitoring & billing:** `onlyChanged: true` skips unchanged records when `stateStoreName` is set, but `apify-actor-start` still applies once per run.
+- **🌍 Regional routing:** `bitrix24.ae` redirects to `.com`, so `ae` requests automatically route to `com`.
 
 Plug it into MCP clients via Apify's MCP server:
 
@@ -129,7 +132,7 @@ Plug it into MCP clients via Apify's MCP server:
 }
 ```
 
-## Bugs & more actors by Lenivich
+## 🔗 Bugs & more actors by Lenivich
 
 Script broke, a field went missing, or a regional layout changed? Open an issue in [GitHub Issues](https://github.com/Lenivich/bitrix24-scraper-apify-examples/issues) with your input JSON and error output.
 
